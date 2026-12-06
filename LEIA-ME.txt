@@ -1,0 +1,17 @@
+VIDA VIVA — versão instalável
+
+COLOCAR NO AR (primeira vez)
+1. Crie uma conta gratuita em netlify.com (pode entrar com o Google).
+2. Abra app.netlify.com/drop e arraste esta pasta inteira (vida-viva-app) para a área indicada.
+3. Em "Site configuration" > "Change site name", escolha o endereço definitivo, por exemplo: vidaviva-nvv.netlify.app
+   Importante: escolha o nome antes de compartilhar. Mudar o endereço depois faz cada pessoa perder os dados daquele aparelho.
+
+INSTALAR NO CELULAR
+- iPhone: abra o endereço no Safari > botão Compartilhar > "Adicionar à Tela de Início".
+- Android: abra no Chrome > menu (⋮) > "Instalar app" ou "Adicionar à tela inicial".
+
+ATUALIZAR DEPOIS
+No painel do site no Netlify, aba "Deploys", arraste a nova pasta que o Claude entregar. Quem já instalou recebe a nova versão ao abrir o app.
+
+BACKUP
+Ajustes > Backup > "Exportar meus dados". Para restaurar: "Importar backup" e escolha o arquivo.
